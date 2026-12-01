@@ -12,6 +12,7 @@ const LINKS = [
   { href: '/rings', label: 'Rings' },
   { href: '/pendants', label: 'Pendants' },
   { href: '/bangles', label: 'Bangles' },
+  { href: '/bracelets', label: 'Bracelets' },
   { href: '/leg-rings', label: 'Leg Rings' },
   { href: '/mangalsutras', label: 'Mangalsutras' },
   { href: '/collection', label: 'The whole collection' },
@@ -36,7 +37,7 @@ export function MobileMenu() {
     <>
       <button
         type="button"
-        className="lg:hidden"
+        className="min-[1360px]:hidden"
         aria-haspopup="dialog"
         aria-expanded={open}
         onClick={() => setOpen(true)}

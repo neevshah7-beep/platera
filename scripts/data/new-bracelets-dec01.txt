@@ -1,0 +1,92 @@
+001|flower-disc-cuff-bracelet|Flower Disc Cuff Bracelet|An open cuff with a sparkling flower disc at one end and a small stone at the other.|A slim, adjustable cuff that slips on easily. The pave flower and single stone face each other across the wrist.
+002|crossover-pave-bangle-bracelet|Crossover Pave Bangle Bracelet|A slim bangle that crosses over at the front, with a line of fine sparkle.|A graceful twist of polished silver and sparkle. Easy to wear every day.
+003|hexagon-link-pave-bracelet|Hexagon Link Pave Bracelet|Linked hexagons set with fine sparkle all along the front.|A bright, geometric design that catches the light from every angle.
+004|marquise-end-cuff-bracelet|Marquise End Cuff Bracelet|An open cuff ending in two small sparkling marquise shapes.|Minimal and light, with a little shine at each end.
+005|pave-hinged-bangle-bracelet|Pave Hinged Bangle Bracelet|A hinged bangle set with a band of patterned sparkle.|A classic, polished bangle with a full row of stones across the front.
+006|wavy-pave-bangle-bracelet|Wavy Pave Bangle Bracelet|A wavy bangle lined with sparkle along one edge.|The soft waves give the bangle movement on the wrist.
+007|diamond-cut-plain-bangle-bracelet|Diamond Cut Plain Bangle Bracelet|A plain silver bangle with a faceted, diamond-cut finish.|The facets catch the light all the way round. Simple and timeless.
+008|twin-disc-cuff-bracelet|Twin Disc Cuff Bracelet|An open cuff with two sparkling half discs facing each other.|A modern, minimal cuff with shine at the front.
+009|triple-band-bangle-bracelet|Triple Band Bangle Bracelet|Three slim bands joined into one bangle.|A layered look in a single piece. Polished and elegant.
+010|charm-bead-bracelet|Charm Bead Bracelet|A bangle threaded with silver charms, a heart and a red bead.|A playful charm bracelet with colour and character.
+011|twisted-silver-bangle-bracelet|Twisted Silver Bangle Bracelet|A twisted silver bangle with an adjustable opening.|A traditional twist in polished silver. Easy to wear every day.
+012|butterfly-cuff-bracelet|Butterfly Cuff Bracelet|An open cuff with a sparkling butterfly at each end.|A pretty, light design that suits everyday wear.
+013|pave-bar-bangle-bracelet|Pave Bar Bangle Bracelet|A slim bangle with a short bar of sparkle at the front.|Clean and simple with a touch of shine.
+014|bow-pave-bangle-bracelet|Bow Pave Bangle Bracelet|A slim bangle with a sparkling bow at the front.|A sweet, refined design in polished silver.
+015|twisted-ridge-bangle-bracelet|Twisted Ridge Bangle Bracelet|A twisted bangle with polished ridges and an adjustable opening.|A traditional twist with a bright, crisp finish.
+016|rope-twist-bangle-bracelet|Rope Twist Bangle Bracelet|A bangle twisted like a rope.|A strong, classic texture in polished silver.
+017|charm-twist-bangle-bracelet|Charm Twist Bangle Bracelet|A slim bangle with a small hanging charm at the front.|A dainty bangle with a little movement.
+018|double-twist-bangle-bracelet|Double Twist Bangle Bracelet|Two twisted bands joined as one bangle.|A full, layered twist in bright silver.
+019|wave-twist-bangle-bracelet|Wave Twist Bangle Bracelet|A bangle with a soft wave twist and an adjustable opening.|Flowing, polished silver that is comfortable for every day.
+020|leaf-wrap-cuff-bracelet|Leaf Wrap Cuff Bracelet|A wrap cuff with two sparkling leaves crossing at the front.|A graceful, nature-inspired design.
+021|loop-heart-cuff-bracelet|Loop Heart Cuff Bracelet|A slim cuff with a small open heart and loop at the front.|Delicate and romantic, with a little sparkle.
+022|engraved-plain-bangle-bracelet|Engraved Plain Bangle Bracelet|A plain bangle with fine engraved lines and an adjustable opening.|A simple, classic bangle for everyday wear.
+023|twisted-cut-bangle-bracelet|Twisted Cut Bangle Bracelet|A twisted bangle with cut facets that catch the light.|A traditional design in bright silver.
+024|greek-key-wide-bangle-pair|Greek Key Wide Bangle Pair|A pair of wide bangles with a Greek key border and open scroll pattern.|A bold, traditional pair in bright silver.
+025|plain-polished-bangle-bracelet|Plain Polished Bangle Bracelet|A smooth, polished silver bangle with an adjustable opening.|The simplest design: bright silver for every day.
+026|soft-twist-bangle-bracelet|Soft Twist Bangle Bracelet|A bangle with a soft, gentle twist.|Polished and comfortable for daily wear.
+027|solitaire-hinged-bangle-bracelet|Solitaire Hinged Bangle Bracelet|A hinged bangle with a single bright stone at the front.|A refined, classic bangle with one point of sparkle.
+028|twin-heart-cuff-bracelet|Twin Heart Cuff Bracelet|An open cuff with two sparkling hearts side by side.|A romantic design that sits neatly on the wrist.
+029|solitaire-pave-bangle-bracelet|Solitaire Pave Bangle Bracelet|A bangle with a raised solitaire and a line of sparkle.|An elegant design for occasions.
+030|heart-end-cuff-bracelet|Heart End Cuff Bracelet|An open cuff ending in two small polished hearts.|Simple and sweet, light on the wrist.
+031|engraved-round-bangle-bracelet|Engraved Round Bangle Bracelet|A round bangle with fine engraved detail.|A classic silver bangle with subtle texture.
+032|twist-loop-bangle-bracelet|Twist Loop Bangle Bracelet|A twisted bangle with loops at the opening.|A traditional, adjustable design.
+033|ribbon-twist-bangle-bracelet|Ribbon Twist Bangle Bracelet|A bangle twisted like a ribbon.|Smooth, flowing silver with a polished finish.
+034|pave-stacking-bangle-pair|Pave Stacking Bangle Pair|Two slim bangles lined with sparkle all the way round.|Wear them together or apart. Bright and easy to stack.
+035|circle-end-cuff-bracelet|Circle End Cuff Bracelet|An open cuff ending in two small sparkling circles.|A minimal, modern cuff.
+036|wide-twist-bangle-bracelet|Wide Twist Bangle Bracelet|A wide twisted bangle with an adjustable opening.|A bold twist in polished silver.
+037|crossover-twin-bangle-bracelet|Crossover Twin Bangle Bracelet|Two slim bands crossing over each other.|A light, layered look in one bangle.
+038|double-wave-bangle-bracelet|Double Wave Bangle Bracelet|Two wavy bands joined into one bangle.|A flowing, polished design.
+039|pave-flower-disc-cuff-bracelet|Pave Flower Disc Cuff Bracelet|An open cuff with a pave disc and a flower disc facing each other.|A balanced, sparkling design.
+040|small-twist-bangle-bracelet|Small Twist Bangle Bracelet|A slim twisted bangle.|Light and simple for everyday wear.
+041|greek-key-scroll-bangle-set|Greek Key Scroll Bangle Set|A set of three wide bangles with a Greek key border and scroll pattern.|A grand, traditional set for occasions.
+042|thin-pave-bangle-bracelet|Thin Pave Bangle Bracelet|A thin bangle with a line of fine sparkle.|A delicate shine for everyday wear.
+043|horseshoe-end-cuff-bracelet|Horseshoe End Cuff Bracelet|An open cuff ending in two small sparkling horseshoe shapes.|A neat, minimal cuff.
+044|greek-key-bangle-pair|Greek Key Bangle Pair|A pair of bangles with Greek key and scroll patterns.|A traditional pair in bright silver.
+045|slim-hinged-bangle-bracelet|Slim Hinged Bangle Bracelet|A slim hinged bangle with a small sparkling detail.|Simple and refined, with a secure clasp.
+046|flower-cluster-tennis-bracelet|Flower Cluster Tennis Bracelet|A chain of sparkling flower clusters with a box clasp.|A glamorous bracelet that sparkles all the way round.
+047|two-tone-braided-bracelet|Two-Tone Braided Bracelet|A braided bracelet in silver and a warm gold tone.|A rich, woven texture with two colours.
+048|wavy-two-tone-bracelet|Wavy Two-Tone Bracelet|A wavy bracelet in silver and a warm gold tone.|A light, flowing design with a touch of warmth.
+049|wavy-chain-bracelet|Wavy Chain Bracelet|A wavy chain bracelet with an adjustable extender.|Light and graceful, adjustable to fit.
+050|heart-wave-pave-bracelet|Heart Wave Pave Bracelet|Waves of sparkle meeting at small hearts.|A romantic, flowing design.
+051|twisted-pave-bracelet|Twisted Pave Bracelet|A slim twisted bracelet lined with fine sparkle.|A delicate twist that catches the light.
+052|key-heart-bracelet|Key Heart Bracelet|A slim bracelet with a sparkling heart-shaped key.|A sweet, meaningful design.
+053|marquise-link-statement-bracelet|Marquise Link Statement Bracelet|Linked marquise shapes filled with sparkle.|A striking statement bracelet for occasions.
+054|baguette-bar-bracelet|Baguette Bar Bracelet|A slim bracelet with a row of baguette stones at the front.|Clean, modern sparkle.
+055|pave-edge-bangle-bracelet|Pave Edge Bangle Bracelet|A polished bangle with sparkle along one edge.|A refined bangle with a subtle shine.
+056|oval-link-pave-bracelet|Oval Link Pave Bracelet|Open oval links lined with sparkle.|A light, elegant chain-like bracelet.
+057|infinity-twist-bracelet|Infinity Twist Bracelet|A slim bracelet with a sparkling infinity twist.|A meaningful, graceful design.
+058|knot-bracelet|Knot Bracelet|A slim bracelet with a polished knot at the front.|A classic love-knot design in silver.
+059|infinity-pave-bracelet|Infinity Pave Bracelet|A slim bracelet with an infinity loop of sparkle.|A delicate, meaningful design.
+060|evil-eye-bead-bracelet|Evil Eye Bead Bracelet|Silver beads with a blue evil eye at the centre.|A protective charm in polished silver.
+061|heart-link-bracelet|Heart Link Bracelet|A slim bracelet with a sparkling open heart at the front.|Sweet and romantic.
+062|two-tone-layered-bracelet|Two-Tone Layered Bracelet|Layered strands in silver and gold tone, with an extender.|A rich, layered look in one bracelet.
+063|two-tone-twist-chain-bracelet|Two-Tone Twist Chain Bracelet|A twisted chain in silver and a warm gold tone.|A warm, textured bracelet.
+064|wave-heart-pave-bracelet|Wave Heart Pave Bracelet|A wave of sparkle with a small heart at the centre.|A graceful, romantic design.
+065|padlock-mesh-bracelet|Padlock Mesh Bracelet|A mesh bracelet with a polished padlock at the front.|A bold, modern design in bright silver.
+066|buckle-chain-bracelet|Buckle Chain Bracelet|A chain bracelet with a sparkling buckle.|A modern, stylish design.
+067|heart-and-square-link-bracelet|Heart and Square Link Bracelet|Alternating hearts and square stones on a slim chain.|A pretty, detailed bracelet with sparkle.
+068|curb-chain-ring-bracelet|Curb Chain Ring Bracelet|A curb chain with a sparkling ring clasp.|A bold, modern chain bracelet.
+069|triangle-pave-bracelet|Triangle Pave Bracelet|A row of sparkling triangles across the front.|A crisp, geometric design.
+070|pave-ball-knot-bracelet|Pave Ball Knot Bracelet|A pave ball between two polished knots.|A statement bracelet with shine and texture.
+071|bow-bar-bracelet|Bow Bar Bracelet|A slim bracelet with a sparkling bow and bar.|A refined, pretty design.
+072|scroll-pave-bracelet|Scroll Pave Bracelet|A slim bracelet with sparkling scrolls at the front.|An elegant, detailed design.
+073|teardrop-loop-bracelet|Teardrop Loop Bracelet|A slim bracelet with an open teardrop loop of sparkle.|A graceful, modern design.
+074|tennis-line-bracelet|Tennis Line Bracelet|A single line of sparkling stones.|A classic tennis-style bracelet.
+075|tapered-pave-bracelet|Tapered Pave Bracelet|A slim bracelet with a tapering row of stones.|A neat, sparkling design.
+076|chain-pave-bangle-bracelet|Chain Pave Bangle Bracelet|A bangle with a sparkling chain-link front.|A detailed, elegant bangle.
+077|evil-eye-pave-bracelet|Evil Eye Pave Bracelet|A blue evil eye in a sparkling frame.|A protective charm with shine.
+078|twist-link-pave-bracelet|Twist Link Pave Bracelet|Twisted links lined with sparkle.|A rich, textured bracelet.
+079|gold-tone-bar-bracelet|Gold-Tone Bar Bracelet|A slim bar bracelet in a warm gold tone.|A minimal, warm design.
+080|knot-accent-bracelet|Knot Accent Bracelet|A slim bracelet with a small knot accent.|Simple and light for everyday wear.
+081|horseshoe-pave-bracelet|Horseshoe Pave Bracelet|A slim bracelet with a sparkling horseshoe at the front.|A lucky charm design.
+082|buckle-curb-bracelet|Buckle Curb Bracelet|A curb chain bracelet with a sparkling buckle.|A bold, modern bracelet.
+083|layered-wire-bangle-bracelet|Layered Wire Bangle Bracelet|Fine layered wires in one bangle.|A light, layered look.
+084|graduated-stone-bangle-bracelet|Graduated Stone Bangle Bracelet|A bangle with a row of round stones at the front.|An elegant, sparkling design.
+085|chain-link-pave-bracelet|Chain Link Pave Bracelet|Linked loops filled with sparkle.|A bright, detailed bracelet.
+086|flower-cuff-bracelet|Flower Cuff Bracelet|An open cuff with a sparkling flower at the front.|A pretty, light cuff.
+087|heart-row-bracelet|Heart Row Bracelet|A row of polished hearts across the front.|A sweet, romantic bracelet.
+088|bead-charm-cuff-bracelet|Bead Charm Cuff Bracelet|An open cuff with silver beads and a charm.|A playful, modern cuff.
+089|infinity-bracelet|Infinity Bracelet|A slim bracelet with a sparkling infinity sign.|A meaningful everyday design.
+090|star-drop-bracelet|Star Drop Bracelet|A slim bracelet with a sparkling star and drop.|A delicate, pretty design.
+091|station-stone-bracelet|Station Stone Bracelet|Small stones set at intervals along a slim chain.|A light, elegant bracelet.
+092|double-infinity-bracelet|Double Infinity Bracelet|A double infinity loop of sparkle.|A striking, meaningful design.

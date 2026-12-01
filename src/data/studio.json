@@ -1000,5 +1000,290 @@
  ],
  "PLT-LGR-090": [
   "PLT-LGR-090-s01"
+ ],
+ "PLT-BRC-001": [
+  "PLT-BRC-001-s01",
+  "PLT-BRC-001-s02",
+  "PLT-BRC-001-s03"
+ ],
+ "PLT-BRC-002": [
+  "PLT-BRC-002-s01"
+ ],
+ "PLT-BRC-003": [
+  "PLT-BRC-003-s01"
+ ],
+ "PLT-BRC-004": [
+  "PLT-BRC-004-s01"
+ ],
+ "PLT-BRC-005": [
+  "PLT-BRC-005-s01",
+  "PLT-BRC-005-s02",
+  "PLT-BRC-005-s03"
+ ],
+ "PLT-BRC-006": [
+  "PLT-BRC-006-s01",
+  "PLT-BRC-006-s02",
+  "PLT-BRC-006-s03"
+ ],
+ "PLT-BRC-007": [
+  "PLT-BRC-007-s01"
+ ],
+ "PLT-BRC-008": [
+  "PLT-BRC-008-s01"
+ ],
+ "PLT-BRC-009": [
+  "PLT-BRC-009-s01"
+ ],
+ "PLT-BRC-010": [
+  "PLT-BRC-010-s01"
+ ],
+ "PLT-BRC-011": [
+  "PLT-BRC-011-s01"
+ ],
+ "PLT-BRC-012": [
+  "PLT-BRC-012-s01"
+ ],
+ "PLT-BRC-013": [
+  "PLT-BRC-013-s01"
+ ],
+ "PLT-BRC-014": [
+  "PLT-BRC-014-s01"
+ ],
+ "PLT-BRC-015": [
+  "PLT-BRC-015-s01"
+ ],
+ "PLT-BRC-016": [
+  "PLT-BRC-016-s01"
+ ],
+ "PLT-BRC-017": [
+  "PLT-BRC-017-s01"
+ ],
+ "PLT-BRC-018": [
+  "PLT-BRC-018-s01"
+ ],
+ "PLT-BRC-019": [
+  "PLT-BRC-019-s01"
+ ],
+ "PLT-BRC-020": [
+  "PLT-BRC-020-s01"
+ ],
+ "PLT-BRC-021": [
+  "PLT-BRC-021-s01"
+ ],
+ "PLT-BRC-022": [
+  "PLT-BRC-022-s01"
+ ],
+ "PLT-BRC-023": [
+  "PLT-BRC-023-s01"
+ ],
+ "PLT-BRC-024": [
+  "PLT-BRC-024-s01"
+ ],
+ "PLT-BRC-025": [
+  "PLT-BRC-025-s01"
+ ],
+ "PLT-BRC-026": [
+  "PLT-BRC-026-s01"
+ ],
+ "PLT-BRC-027": [
+  "PLT-BRC-027-s01"
+ ],
+ "PLT-BRC-028": [
+  "PLT-BRC-028-s01"
+ ],
+ "PLT-BRC-029": [
+  "PLT-BRC-029-s01"
+ ],
+ "PLT-BRC-030": [
+  "PLT-BRC-030-s01"
+ ],
+ "PLT-BRC-031": [
+  "PLT-BRC-031-s01"
+ ],
+ "PLT-BRC-032": [
+  "PLT-BRC-032-s01"
+ ],
+ "PLT-BRC-033": [
+  "PLT-BRC-033-s01"
+ ],
+ "PLT-BRC-034": [
+  "PLT-BRC-034-s01"
+ ],
+ "PLT-BRC-035": [
+  "PLT-BRC-035-s01"
+ ],
+ "PLT-BRC-036": [
+  "PLT-BRC-036-s01"
+ ],
+ "PLT-BRC-037": [
+  "PLT-BRC-037-s01"
+ ],
+ "PLT-BRC-038": [
+  "PLT-BRC-038-s01"
+ ],
+ "PLT-BRC-039": [
+  "PLT-BRC-039-s01"
+ ],
+ "PLT-BRC-040": [
+  "PLT-BRC-040-s01"
+ ],
+ "PLT-BRC-041": [
+  "PLT-BRC-041-s01"
+ ],
+ "PLT-BRC-042": [
+  "PLT-BRC-042-s01"
+ ],
+ "PLT-BRC-043": [
+  "PLT-BRC-043-s01"
+ ],
+ "PLT-BRC-044": [
+  "PLT-BRC-044-s01"
+ ],
+ "PLT-BRC-045": [
+  "PLT-BRC-045-s01"
+ ],
+ "PLT-BRC-046": [
+  "PLT-BRC-046-s01",
+  "PLT-BRC-046-s02"
+ ],
+ "PLT-BRC-047": [
+  "PLT-BRC-047-s01"
+ ],
+ "PLT-BRC-048": [
+  "PLT-BRC-048-s01"
+ ],
+ "PLT-BRC-049": [
+  "PLT-BRC-049-s01"
+ ],
+ "PLT-BRC-050": [
+  "PLT-BRC-050-s01"
+ ],
+ "PLT-BRC-051": [
+  "PLT-BRC-051-s01"
+ ],
+ "PLT-BRC-052": [
+  "PLT-BRC-052-s01"
+ ],
+ "PLT-BRC-053": [
+  "PLT-BRC-053-s01"
+ ],
+ "PLT-BRC-054": [
+  "PLT-BRC-054-s01"
+ ],
+ "PLT-BRC-055": [
+  "PLT-BRC-055-s01"
+ ],
+ "PLT-BRC-056": [
+  "PLT-BRC-056-s01"
+ ],
+ "PLT-BRC-057": [
+  "PLT-BRC-057-s01"
+ ],
+ "PLT-BRC-058": [
+  "PLT-BRC-058-s01"
+ ],
+ "PLT-BRC-059": [
+  "PLT-BRC-059-s01"
+ ],
+ "PLT-BRC-060": [
+  "PLT-BRC-060-s01"
+ ],
+ "PLT-BRC-061": [
+  "PLT-BRC-061-s01"
+ ],
+ "PLT-BRC-062": [
+  "PLT-BRC-062-s01"
+ ],
+ "PLT-BRC-063": [
+  "PLT-BRC-063-s01"
+ ],
+ "PLT-BRC-064": [
+  "PLT-BRC-064-s01"
+ ],
+ "PLT-BRC-065": [
+  "PLT-BRC-065-s01",
+  "PLT-BRC-065-s02"
+ ],
+ "PLT-BRC-066": [
+  "PLT-BRC-066-s01"
+ ],
+ "PLT-BRC-067": [
+  "PLT-BRC-067-s01",
+  "PLT-BRC-067-s02"
+ ],
+ "PLT-BRC-068": [
+  "PLT-BRC-068-s01"
+ ],
+ "PLT-BRC-069": [
+  "PLT-BRC-069-s01"
+ ],
+ "PLT-BRC-070": [
+  "PLT-BRC-070-s01"
+ ],
+ "PLT-BRC-071": [
+  "PLT-BRC-071-s01"
+ ],
+ "PLT-BRC-072": [
+  "PLT-BRC-072-s01"
+ ],
+ "PLT-BRC-073": [
+  "PLT-BRC-073-s01"
+ ],
+ "PLT-BRC-074": [
+  "PLT-BRC-074-s01"
+ ],
+ "PLT-BRC-075": [
+  "PLT-BRC-075-s01"
+ ],
+ "PLT-BRC-076": [
+  "PLT-BRC-076-s01"
+ ],
+ "PLT-BRC-077": [
+  "PLT-BRC-077-s01"
+ ],
+ "PLT-BRC-078": [
+  "PLT-BRC-078-s01"
+ ],
+ "PLT-BRC-079": [
+  "PLT-BRC-079-s01"
+ ],
+ "PLT-BRC-080": [
+  "PLT-BRC-080-s01"
+ ],
+ "PLT-BRC-081": [
+  "PLT-BRC-081-s01"
+ ],
+ "PLT-BRC-082": [
+  "PLT-BRC-082-s01"
+ ],
+ "PLT-BRC-083": [
+  "PLT-BRC-083-s01"
+ ],
+ "PLT-BRC-084": [
+  "PLT-BRC-084-s01"
+ ],
+ "PLT-BRC-085": [
+  "PLT-BRC-085-s01"
+ ],
+ "PLT-BRC-086": [
+  "PLT-BRC-086-s01"
+ ],
+ "PLT-BRC-087": [
+  "PLT-BRC-087-s01"
+ ],
+ "PLT-BRC-088": [
+  "PLT-BRC-088-s01"
+ ],
+ "PLT-BRC-089": [
+  "PLT-BRC-089-s01"
+ ],
+ "PLT-BRC-090": [
+  "PLT-BRC-090-s01"
+ ],
+ "PLT-BRC-091": [
+  "PLT-BRC-091-s01"
+ ],
+ "PLT-BRC-092": [
+  "PLT-BRC-092-s01"
  ]
 }
